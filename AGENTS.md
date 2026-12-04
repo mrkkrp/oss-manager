@@ -29,5 +29,6 @@ for mass-replication. Then, apply analogous changes to all projects in the
 group (one PR per change) and present a table of projects/PR links to the
 user. Double-check that all projects in the group are covered and none is
 skipped. Arm a watch per PR and merge the changes once CI is green for each
-respective PR. Report completion when all PRs have been merged and CI is
-green on `master` for all of them. If any `master` is red, report that.
+respective PR. PR branches are to be deleted upon merge. Report completion
+when all PRs have been merged and CI is green on `master` for all of them.
+If any `master` is red, report that.
