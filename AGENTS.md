@@ -4,9 +4,7 @@ There instructions are about managing a collection of open source projects.
 The source of truth on which projects we operate on is
 <https://markkarpov.com/oss>. There, each header defines a group of projects
 that the user will likely want to manipulate as a whole by applying a change
-to every project in the group. The 3 first items in the MMark category
-(MMark, MMark CLI, and MMark extensions) should also be recognized as
-Haskell even though they are in their own section.
+to every project in the group.
 
 ## Local checkouts
 
